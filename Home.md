@@ -11,16 +11,16 @@ irFFB2026 uses the famous Pacejka Magic Formula — a proven physics model used 
 What’s making an even bigger difference for many drivers is the vertical component of the formula, which models how up-and-down forces and changing tire loads aƯect steering feel. This allows you to feel weight transfer, suspension movement, and body roll in a very natural way. The combination of SAT and these vertical eƯects results in a much richer and more immersive steering experience that connects you better to the car.
 
 ****Improvements:****<br>
-Easier to Use<br>
-Simplified User Interface with Quick Tips<br>
-Auto Tune for clipping prevention<br>
-Impact force reduction<br>
-Reduced latency – most people won’t need to install vJoy<br>
-Significantly Lower CPU usage<br>
-Improved reliability Easier to Use<br>
-Simplified User Interface with Quick Tips<br>
-Auto Tune for clipping prevention
-Impact force reduction<br>
-Reduced latency – most people won’t need to install vJoy<br>
-Significantly Lower CPU usage<br>
-Improved reliability<br>
+* Easier to Use<br>
+* Simplified User Interface with Quick Tips<br>
+* Auto Tune for clipping prevention<br>
+* Impact force reduction<br>
+* Reduced latency – most people won’t need to install vJoy<br>
+* Significantly Lower CPU usage<br>
+* Improved reliability Easier to Use<br>
+* Simplified User Interface with Quick Tips<br>
+* Auto Tune for clipping prevention
+* Impact force reduction<br>
+* Reduced latency – most people won’t need to install vJoy<br>
+* Significantly Lower CPU usage<br>
+* Improved reliability<br>
