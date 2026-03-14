@@ -24,11 +24,11 @@ allows you to feel weight transfer, suspension movement, and body roll in a very
 way. The combination of SAT and these vertical eƯects results in a much richer and more
 immersive steering experience that connects you better to the car.
 
-**Improvements:**
-Easier to Use
-Simplified User Interface with Quick Tips
-Auto Tune for clipping prevention
-Impact force reduction
-Reduced latency – most people won’t need to install vJoy
-Significantly Lower CPU usage
-Improved reliability
+****Improvements:****
+* Easier to Use
+* Simplified User Interface with Quick Tips
+* Auto Tune for clipping prevention
+* Impact force reduction
+* Reduced latency – most people won’t need to install vJoy
+* Significantly Lower CPU usage
+* Improved reliability
